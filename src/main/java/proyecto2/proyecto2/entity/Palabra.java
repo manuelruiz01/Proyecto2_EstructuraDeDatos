@@ -1,4 +1,6 @@
-package proyecto2.proyecto2.model;
+package proyecto2.proyecto2.entity;
+
+
 
 public class Palabra {
     private int id;
@@ -6,11 +8,12 @@ public class Palabra {
     private String significado;
     private int frecuencia;
 
-    public Palabra(int id, String palabra, String significado) {
-        this.id = id;
+    public Palabra(int id, String palabra, String significado, int frecuencia) {
         this.palabra = palabra;
         this.significado = significado;
-        this.frecuencia = 1;
+        this.frecuencia = frecuencia;
+        this.id = id;
+
     }
 
     public int getId() {
@@ -34,4 +37,20 @@ public class Palabra {
     }
 
 
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public void setPalabra(String palabra) {
+        this.palabra = palabra;
+    }
+
+    public void setSignificado(String significado) {
+        this.significado = significado;
+    }
+
+    @Override
+    public String toString() {
+        return id+","+palabra+","+significado+","+frecuencia;
+    }
 }
